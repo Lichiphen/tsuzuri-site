@@ -1,0 +1,319 @@
+{{ define "main" }}
+<!-- Hero Section -->
+<section class="hero" aria-label="綴（Tsuzuri）公式ホームページ">
+  <div class="hero-art" aria-hidden="true">
+    <img class="hero-part hero-key" src="{{ "images/hero-key.webp" | relURL }}" alt="" width="600" height="1206" decoding="async">
+    <img class="hero-part hero-profile" src="{{ "images/hero-profile.webp" | relURL }}" alt="" width="720" height="1166" decoding="async">
+  </div>
+
+  <div class="hero-frame" aria-hidden="true">
+    <span class="frame-line frame-line-top"></span>
+    <span class="frame-line frame-line-bottom"></span>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-vertical-sub" aria-hidden="true">
+      <span>物語を、静かにかたちへ</span>
+    </div>
+
+    <div class="hero-center">
+      <p class="hero-eyebrow">Visual Novel Game Engine</p>
+      <h1 class="hero-title">
+        <img class="hero-kanji-img" src="{{ "images/hero-tsuzuri.webp" | relURL }}" alt="綴（Tsuzuri）" width="960" height="823" fetchpriority="high">
+        <span class="sr-only">綴（Tsuzuri）— ビジュアルノベル向けゲームエンジン</span>
+      </h1>
+      <p class="hero-ruby">つづり &ensp;／&ensp; Tsuzuri</p>
+      <p class="hero-lead">
+        プログラムに詳しくない人でも、<br>
+        自分の物語をゲームという形にできるように。<br>
+        創作そのものに寄り添う、個人開発のビジュアルノベルエンジンです。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#apply">利用希望フォームへ</a>
+        <a class="btn btn-ghost" href="#features">できることを見る</a>
+      </div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#about" aria-label="下のセクションへ進む">
+    <span class="scroll-label">辿る</span>
+    <span class="scroll-line" aria-hidden="true"></span>
+  </a>
+</section>
+
+<!-- Intro / About -->
+<section class="section reveal" id="about">
+  <div class="container container-narrow">
+    <header class="section-head">
+      <p class="section-kicker">ABOUT TSUZURI</p>
+      <h2 class="section-title">「綴」という道具について</h2>
+      <div class="hairline hairline-sakura" aria-hidden="true"></div>
+    </header>
+
+    <div class="prose">
+      <p>
+        「綴（つづり）」は、個人で開発しているビジュアルノベル向けのゲームエンジンです。作品制作を通じたデバッグ面では、友人のこまつなのきゃっす〜さんにも協力いただきながら、少しずつ磨き上げています。
+      </p>
+      <p>
+        小説やシナリオを書くような感覚でテキストを用意し、キャラクターの立ち絵や背景、音楽、効果音、選択肢を重ねていくことで、ひとつのゲームとして動かすことができます。
+      </p>
+      <p>
+        「ゲーム制作」と聞くと、専門的なプログラミング知識や複雑な設定が要りそうに感じるかもしれません。凝った演出を突き詰めれば覚えることも広がりますが、綴が目指しているのは<strong>「プログラムに詳しくない人でも、自分の物語をゲームという形にできるツール」</strong>です。
+      </p>
+      <p>
+        作品を1本作るたびに同じ下準備を繰り返す手間はエンジンに任せて、作者は物語や演出を考える時間を楽しめるように。そんな思いから、このエンジンを育てています。
+      </p>
+    </div>
+
+    <div class="dev-showcase">
+      <p class="dev-showcase-label">開発中の様子（X の投稿）</p>
+      <div class="dev-links">
+        <a class="inline-card" href="{{ .Site.Params.tweet1URL }}" target="_blank" rel="noopener noreferrer">
+          <span class="inline-card-tag">X / Post 01</span>
+          <span class="inline-card-title">綴の動作・開発紹介ポストを見る</span>
+          <span class="inline-card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="inline-card" href="{{ .Site.Params.tweet2URL }}" target="_blank" rel="noopener noreferrer">
+          <span class="inline-card-tag">X / Post 02</span>
+          <span class="inline-card-title">エディタ・演出の紹介ポストを見る</span>
+          <span class="inline-card-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="section section-tinted reveal" id="features">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-kicker">CAPABILITIES</p>
+      <h2 class="section-title">そもそも「綴」で何ができるのか</h2>
+      <div class="hairline hairline-fuji" aria-hidden="true"></div>
+      <p class="section-desc">
+        テキストを並べるだけで始められる手軽さと、縦書きノベルやドット絵表現、立体演出まで支える柔軟さを備えています。
+      </p>
+    </header>
+
+    <div class="feature-grid">
+      {{- range .Site.Data.features.groups }}
+      <article class="feature-card accent-{{ .accent }}">
+        <div class="feature-card-head">
+          <span class="feature-num">{{ .number }}</span>
+          <h3 class="feature-title">{{ .title }}</h3>
+        </div>
+        <p class="feature-lead">{{ .lead }}</p>
+        <ul class="feature-list">
+          {{- range .items }}
+          <li>{{ . }}</li>
+          {{- end }}
+        </ul>
+      </article>
+      {{- end }}
+    </div>
+
+    <div class="feature-note reveal">
+      <p>
+        このほかにも、縦書きノベルやレトロなドット絵ゲームを作るための仕組みを備えており、せっかく描いたドット絵がにじんで荒くなることもありません。最初からサンプル作品も同梱しているため、実際に動く中身を覗きながら「なるほど、こう組むのか」と確かめつつ作り始められます。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Accordion -->
+<section class="section reveal" id="faq">
+  <div class="container container-narrow">
+    <header class="section-head">
+      <p class="section-kicker">QUESTIONS &amp; ANSWERS</p>
+      <h2 class="section-title">よくある質問</h2>
+      <div class="hairline hairline-gold" aria-hidden="true"></div>
+      <p class="section-desc">
+        綴でできることや動作環境、書き出し、ライセンスについてまとめました。項目を押すと答えが開きます。
+      </p>
+    </header>
+
+    <div class="faq-list" data-accordion>
+      {{- range $idx, $item := .Site.Data.faq.items }}
+      <div class="faq-item">
+        <button
+          class="faq-trigger"
+          type="button"
+          id="faq-btn-{{ $idx }}"
+          aria-expanded="false"
+          aria-controls="faq-panel-{{ $idx }}"
+        >
+          <span class="faq-meta">
+            <span class="faq-cat">{{ $item.category }}</span>
+            <span class="faq-q">{{ $item.question }}</span>
+          </span>
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div
+          class="faq-panel"
+          id="faq-panel-{{ $idx }}"
+          role="region"
+          aria-labelledby="faq-btn-{{ $idx }}"
+          hidden
+        >
+          <div class="faq-panel-inner">
+            <p>{{ $item.answer }}</p>
+          </div>
+        </div>
+      </div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+
+<!-- Distribution Conditions -->
+<section class="section section-tinted reveal" id="conditions">
+  <div class="container container-narrow">
+    <header class="section-head">
+      <p class="section-kicker">CURRENT DISTRIBUTION</p>
+      <h2 class="section-title">誰にでも使ってほしいけれど、<br class="sp-br">今は少しだけ条件があります</h2>
+      <div class="hairline hairline-sakura" aria-hidden="true"></div>
+    </header>
+
+    <div class="prose">
+      <p>
+        綴は、一部の技術者だけが使えるようなツールにするつもりはありません。むしろ、<strong>これまでゲームを作ったことがない方や、プログラミングに苦手意識がある方にこそ触ってほしい</strong>と考えています。面白い物語を書ける力と、プログラムを組める力はまったく別のものだからです。
+      </p>
+      <p>
+        ただひとつだけ事情があり、<strong>今の綴はまだ完成品ではありません。</strong>毎日機能を加えたり、自分でゲームを作りながら不具合を直して使い勝手を整えたりしている開発途上の段階です。
+      </p>
+      <p>
+        そのため現時点では、誰でも自由にダウンロードできる一般公開にはせず、不具合の確認や修正版のお渡しができる<strong>「きちんと意思疎通が取れる方」</strong>に限ってお渡ししています。
+      </p>
+      <p>
+        技術力や制作経験で人を選ぶことはありません。初心者の方も大歓迎です。「こういう演出をしたいけれど、どうすればいい？」といったご相談も気軽にお寄せください。ただ、お渡ししたあとに連絡が途絶えてしまうとトラブル時にお手伝いができなくなるため、最低限のやり取りができることだけお約束いただければ幸いです。
+      </p>
+    </div>
+
+    <div class="policy-grid">
+      <div class="policy-item">
+        <span class="policy-label">現在の定員</span>
+        <p class="policy-value">5名まで</p>
+        <p class="policy-sub">丁寧に向き合える範囲で人数を区切っています。</p>
+      </div>
+      <div class="policy-item">
+        <span class="policy-label">やり取りの形</span>
+        <p class="policy-value">作者と一対一</p>
+        <p class="policy-sub">現時点でコミュニティは設けず、トラブル防止のため個別にご案内します。</p>
+      </div>
+      <div class="policy-item">
+        <span class="policy-label">作品の秘密</span>
+        <p class="policy-value">口外しません</p>
+        <p class="policy-sub">大切な制作中作品の情報を外部へ漏らすことは一切ありません。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- For Whom -->
+<section class="section reveal" id="for-whom">
+  <div class="container container-narrow">
+    <header class="section-head">
+      <p class="section-kicker">FOR CREATORS</p>
+      <h2 class="section-title">どんな人に使ってほしい？</h2>
+      <div class="hairline hairline-fuji" aria-hidden="true"></div>
+    </header>
+
+    <div class="prose">
+      <p>
+        作る作品のジャンルや規模は、本当に何でも構いません。短い掌編でも、選択肢のある恋愛ゲームでも、ホラーでも、じっくり腰を据えた長編でも。R18やZ指定の作品も問題ありません。「まずは試しに1本作ってみたい」という方も大歓迎です。
+      </p>
+      <p>
+        頭の中にいくつも物語を溜め込んでいるのに、時間が足りなかったり、制作環境を整えるだけで力尽きてしまったり……。ものづくりをする方なら、一度は覚えがあるのではないでしょうか。そんな方々が少しでも気楽に物語を形にできたらと願っています。
+      </p>
+      <p>
+        制作スタイルも自由です。AIを活用して作る方でも、すべて自分の手作業で仕上げたい方でも、どちらでも構いません。大切なのは手段ではなく、「自分が作りたいと思った作品を、実際に形にしてみること」だと考えています。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Application Form -->
+<section class="section section-tinted reveal" id="apply">
+  <div class="container container-narrow">
+    <header class="section-head">
+      <p class="section-kicker">APPLICATION</p>
+      <h2 class="section-title">使ってみたい方はこちらから</h2>
+      <div class="hairline hairline-gold" aria-hidden="true"></div>
+    </header>
+
+    <div class="apply-box">
+      <p class="apply-intro">
+        利用をご希望の方は、専用のGoogleフォームよりお声がけください。ご記入いただくのは次の項目だけです。
+      </p>
+
+      <ol class="apply-steps">
+        <li>
+          <span class="step-num">01</span>
+          <span>龍龍をフォローしているアカウントのID</span>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <span>フォローしているSNS名</span>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <span>お呼びしてもよいお名前（ハンドルネームで構いません）</span>
+        </li>
+        <li>
+          <span class="step-num">04</span>
+          <span>メッセージ（作ってみたい作品や興味を持ったきっかけなど。「とりあえず触ってみたい！」の一言でも大丈夫です）</span>
+        </li>
+      </ol>
+
+      <div class="apply-flow">
+        <p>
+          内容を確認したあと、ご記入いただいたアカウント宛てにこちらからご連絡いたします。やり取りができることを確認でき次第、無償にて綴をお渡しします。使ってみて良かった点など、感想を教えていただけたら嬉しいです。
+        </p>
+      </div>
+
+      <div class="apply-cta">
+        <a class="btn btn-primary btn-large" href="{{ .Site.Params.formURL }}" target="_blank" rel="noopener noreferrer">
+          <span>綴 利用希望フォーム（Googleフォーム）</span>
+          <span class="btn-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <ul class="apply-notes">
+        <li>フォームを送信した時点で配布が確定するわけではありません。</li>
+        <li>ご連絡まで少しお時間をいただく場合があります。</li>
+        <li><strong>ご連絡が取れない場合は、配布を見送らせていただきます</strong>のでご了承ください。</li>
+        <li>現時点では5名までの受付とし、作者と一対一でのやり取りとなります。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Closing Message -->
+<section class="section section-closing reveal" id="closing">
+  <div class="container container-narrow">
+    <div class="closing-card">
+      <p class="section-kicker">EPILOGUE</p>
+      <h2 class="closing-title">最後に</h2>
+      <div class="hairline hairline-sakura" aria-hidden="true"></div>
+      <div class="prose prose-centered">
+        <p>
+          綴はもともと、私自身がゲームを作りやすくするために始めたツールです。<br>
+          けれど作り続けるうちに、「ほかの人にも使ってもらえたら面白いのではないか」と思うようになりました。
+        </p>
+        <p>
+          ひとりで書ける物語や思いつく使い方には、どうしても限りがあります。<br>
+          違う感性を持った方が手に取れば、私には想像もつかないような作品が生まれるはずです。
+        </p>
+        <p>
+          それは開発者としても、ひとりの創作者としても、とても心躍ることです。<br>
+          まだまだ発展途上のエンジンですが、これから少しずつ育てていきます。
+        </p>
+        <p class="closing-sign">
+          「綴で何か作ってみたいな」と少しでも思ってくださった方は、ぜひフォームからひと言お声がけください。<br>
+          皆さんがどんな物語を綴っていくのか、楽しみにしています。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,14 @@
+# Hugo ビルド成果物・キャッシュ
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# OS・エディタ生成物
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+
+# �N���E�h���������t�@�C��
+*[conflicted]*

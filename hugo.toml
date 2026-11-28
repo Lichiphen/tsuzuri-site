@@ -1,0 +1,23 @@
+baseURL = "https://example.github.io/tsuzuri/"
+languageCode = "ja"
+defaultContentLanguage = "ja"
+title = "綴（Tsuzuri）｜物語を静かにかたちにするビジュアルノベルエンジン"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  siteName = "綴（Tsuzuri）"
+  tagline = "物語を静かにかたちにするビジュアルノベルエンジン"
+  description = "綴（Tsuzuri）は、プログラムに詳しくない人でも自分の物語をゲームという形にできる個人開発のビジュアルノベル向けゲームエンジンです。テキストから立ち絵・演出・マルチプラットフォーム書き出しまで、創作に寄り添います。"
+  author = "龍龍（Ronron）"
+  ogImage = "images/ogp.png"
+  formURL = "https://forms.gle/BSWtn1MikX2jjXWg6"
+  xURL = "https://x.com/RonronAmethyst"
+  blueskyURL = "https://bsky.app/profile/varonron.bsky.social"
+  blogURL = "https://ronron.cloudfree.jp/tsuzuri"
+  tweet1URL = "https://twitter.com/RonronAmethyst/status/2125275475899806198"
+  tweet2URL = "https://twitter.com/RonronAmethyst/status/2126342763289682051"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
