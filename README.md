@@ -22,10 +22,17 @@ hugo --minify
 
 `public/` フォルダに静的ファイル一式が出力されます。
 
-## GitHub Pages で公開する手順
+## GitHub Pages で公開する手順（カスタムドメイン `tsuzuri.lichiphen.com`）
 
-1. GitHub で新しいリポジトリを作成します。
-2. `hugo.toml` の `baseURL` を公開先 URL（例：`https://<ユーザー名>.github.io/<リポジトリ名>/`）に書き換えます。
-3. このフォルダから `main` ブランチを GitHub へプッシュします。
-4. GitHub リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選びます。
-5. 自動でビルドが走り、サイトが公開されます。
+このフォルダはエンジン本体とは独立した Git リポジトリのため、ホームページ専用の公開リポジトリとして安全に公開できます。
+
+1. GitHub でホームページ専用の新しいリポジトリ（例：`tsuzuri-site`）を作成します。
+2. このフォルダ（`D:\_サイト制作\tsuzuri`）からリモートを追加して `main` ブランチをプッシュします。
+3. `lichiphen.com` の DNS 設定で、以下の **CNAME レコード** を追加します。
+   - ホスト名（名前）：`tsuzuri`
+   - 値（ターゲット）：`<あなたのGitHubユーザー名>.github.io`
+4. GitHub リポジトリの **Settings → Pages** で以下を設定します。
+   - **Build and deployment → Source**：`GitHub Actions`
+   - **Custom domain**：`tsuzuri.lichiphen.com` を入力して Save
+   - DNS 反映後、**Enforce HTTPS** にチェックを入れる
+5. 自動でビルドが走り、`https://tsuzuri.lichiphen.com/` で公開されます。

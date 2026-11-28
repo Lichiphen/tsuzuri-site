@@ -1,14 +1,14 @@
-# Hugo ビルド成果物・キャッシュ
+# Hugo 繝薙Ν繝画�譫懃黄繝ｻ繧ｭ繝｣繝�す繝･
 /public/
 /resources/_gen/
 .hugo_build.lock
 
-# OS・エディタ生成物
+# OS繝ｻ繧ｨ繝�ぅ繧ｿ逕滓�迚ｩ
 .DS_Store
 Thumbs.db
 *.swp
 *.swo
 .vscode/
 
-# �N���E�h���������t�@�C��
-*[conflicted]*
+# クラウド同期競合ファイル
+*\[conflicted\]*
