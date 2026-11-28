@@ -40,6 +40,33 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 24px);
   background-color: var(--bg-deep);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(197, 176, 132, 0.38) #121114;
+}
+
+/* スクロールバー（テーマ色：墨色トラック × 淡金つまみ・ホバー薄桜） */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #121114;
+  border-left: 1px solid rgba(197, 176, 132, 0.08);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 176, 132, 0.34);
+  border: 2px solid #121114;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 197, 206, 0.56);
+}
+
+::-webkit-scrollbar-corner {
+  background: #121114;
 }
 
 body {
