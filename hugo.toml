@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 [params]
   siteName = "綴（Tsuzuri）"
   tagline = "物語を静かにかたちにするビジュアルノベルエンジン"
-  description = "綴（Tsuzuri）は、プログラムに詳しくない人でも自分の物語をゲームという形にできる個人開発のビジュアルノベル向けゲームエンジンです。テキストから立ち絵・演出・マルチプラットフォーム書き出しまで、創作に寄り添います。"
+  description = "綴（Tsuzuri）は、プログラムに詳しくない人でも自分の物語をゲームという形にできる個人開発のビジュアルノベル向けゲームエンジンです。文章から立ち絵・演出・パソコンやスマホ向けの書き出しまで、創作に寄り添います。"
   author = "龍龍（Ronron）"
   ogImage = "images/ogp.png"
   formURL = "https://forms.gle/BSWtn1MikX2jjXWg6"
