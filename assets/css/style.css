@@ -1276,6 +1276,150 @@ a {
   }
 }
 
+/* ==========================================================================
+   Tsuzuri Rond Portal Link & Banner
+   ========================================================================== */
+.btn-rond {
+  border: 1px solid var(--line-sakura);
+  background: linear-gradient(135deg, rgba(232, 197, 206, 0.14), rgba(197, 176, 132, 0.14));
+  color: var(--ink-primary);
+}
+
+.btn-rond:hover {
+  border-color: var(--sakura);
+  background: linear-gradient(135deg, rgba(232, 197, 206, 0.24), rgba(197, 176, 132, 0.22));
+  transform: translateY(-1px);
+}
+
+.rond-portal-band {
+  padding: 52px 28px 12px;
+}
+
+.rond-portal-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 22px;
+  padding: 26px 30px;
+  border: 1px solid var(--line-gold);
+  border-radius: 4px;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(232, 197, 206, 0.12), transparent 55%),
+    radial-gradient(circle at 88% 80%, rgba(197, 176, 132, 0.14), transparent 60%),
+    linear-gradient(135deg, rgba(24, 21, 30, 0.92), rgba(18, 17, 21, 0.92));
+  overflow: hidden;
+  transition: border-color 0.35s var(--ease-calm), transform 0.35s var(--ease-calm), box-shadow 0.35s var(--ease-calm);
+}
+
+.rond-portal-card::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(197, 176, 132, 0.16);
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.rond-portal-ring {
+  position: absolute;
+  right: -36px;
+  top: 50%;
+  width: 180px;
+  height: 180px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  border: 1px dashed rgba(197, 176, 132, 0.18);
+  pointer-events: none;
+}
+
+.rond-portal-seal {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid rgba(197, 176, 132, 0.56);
+  background: rgba(18, 17, 20, 0.85);
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  color: var(--gold);
+  transition: border-color 0.35s var(--ease-calm), color 0.35s var(--ease-calm), transform 0.35s var(--ease-calm);
+}
+
+.rond-portal-body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rond-portal-kicker {
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  color: var(--gold);
+}
+
+.rond-portal-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+}
+
+.rond-portal-desc {
+  font-size: 0.88rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+}
+
+.rond-portal-cta {
+  position: relative;
+  padding: 9px 18px;
+  border: 1px solid var(--line-gold);
+  border-radius: 2px;
+  font-size: 0.84rem;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  white-space: nowrap;
+  transition: border-color 0.35s var(--ease-calm), color 0.35s var(--ease-calm), background-color 0.35s var(--ease-calm);
+}
+
+.rond-portal-card:hover {
+  border-color: var(--sakura);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
+}
+
+.rond-portal-card:hover .rond-portal-seal {
+  border-color: var(--sakura);
+  color: var(--sakura);
+  transform: scale(1.05);
+}
+
+.rond-portal-card:hover .rond-portal-cta {
+  border-color: var(--sakura);
+  color: var(--ink-primary);
+  background: rgba(232, 197, 206, 0.12);
+}
+
+@media (max-width: 767px) {
+  .rond-portal-band {
+    padding: 36px 20px 8px;
+  }
+
+  .rond-portal-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 22px 20px;
+    text-align: left;
+  }
+
+  .rond-portal-cta {
+    justify-self: start;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -11,6 +11,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   author = "龍龍（Ronron）"
   ogImage = "images/ogp.png"
   formURL = "https://forms.gle/BSWtn1MikX2jjXWg6"
+  rondURL = "https://tsuzuri-rond.lichiphen.com/"
   xURL = "https://x.com/RonronAmethyst"
   blueskyURL = "https://bsky.app/profile/varonron.bsky.social"
   blogURL = "https://ronron.cloudfree.jp/tsuzuri"
