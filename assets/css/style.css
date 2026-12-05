@@ -1524,9 +1524,8 @@ a {
   transform: translateX(3px);
 }
 
-.showcase-footer {
-  margin-top: 32px;
-  text-align: center;
+.showcase-rond-wrap {
+  margin-top: 36px;
 }
 
 @media (max-width: 900px) {

@@ -94,4 +94,16 @@
       if (e.key === "Escape") closeNav();
     });
   }
+
+  // 4. ヘッダーロゴ押下で確実に最上部へ戻る
+  const brandLink = document.querySelector(".brand");
+  if (brandLink) {
+    brandLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (history.replaceState) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+  }
 })();

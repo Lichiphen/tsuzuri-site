@@ -36,28 +36,10 @@
     </div>
   </div>
 
-  <a class="scroll-cue" href="#rond" aria-label="下のセクションへ進む">
+  <a class="scroll-cue" href="#about" aria-label="下のセクションへ進む">
     <span class="scroll-label">辿る</span>
     <span class="scroll-line" aria-hidden="true"></span>
   </a>
-</section>
-
-<!-- Tsuzuri Rond Portal Showcase -->
-<section class="rond-portal-band reveal" id="rond" aria-label="Tsuzuri Rond 作品ポータルのご案内">
-  <div class="container container-narrow">
-    <a class="rond-portal-card" href="{{ .Site.Params.rondURL }}" target="_blank" rel="noopener noreferrer">
-      <span class="rond-portal-ring" aria-hidden="true"></span>
-      <span class="rond-portal-seal" aria-hidden="true">輪</span>
-      <span class="rond-portal-body">
-        <span class="rond-portal-kicker">WORKS PORTAL — TSUZURI ROND</span>
-        <span class="rond-portal-title">Tsuzuri Rond（つづり・ろんど）</span>
-        <span class="rond-portal-desc">
-          綴（Tsuzuri）で紡がれた物語が集まり、作者と読み手の輪（Rond）が広がっていく作品ポータルサイトです。
-        </span>
-      </span>
-      <span class="rond-portal-cta" aria-hidden="true">作品を見に行く ↗</span>
-    </a>
-  </div>
 </section>
 
 <!-- Intro / About -->
@@ -168,9 +150,18 @@
       {{- end }}
     </div>
 
-    <div class="showcase-footer">
-      <a class="btn btn-rond" href="{{ .Site.Params.rondURL }}" target="_blank" rel="noopener noreferrer">
-        ほかの綴作品も見る（Tsuzuri Rond ↗）
+    <div class="showcase-rond-wrap">
+      <a class="rond-portal-card" href="{{ .Site.Params.rondURL }}" target="_blank" rel="noopener noreferrer">
+        <span class="rond-portal-ring" aria-hidden="true"></span>
+        <span class="rond-portal-seal" aria-hidden="true">輪</span>
+        <span class="rond-portal-body">
+          <span class="rond-portal-kicker">WORKS PORTAL — TSUZURI ROND</span>
+          <span class="rond-portal-title">Tsuzuri Rond（つづり・ろんど）</span>
+          <span class="rond-portal-desc">
+            綴（Tsuzuri）で紡がれた物語が集まり、作者と読み手の輪（Rond）が広がっていく作品ポータルサイトです。
+          </span>
+        </span>
+        <span class="rond-portal-cta" aria-hidden="true">作品ポータルを見る ↗</span>
       </a>
     </div>
   </div>
