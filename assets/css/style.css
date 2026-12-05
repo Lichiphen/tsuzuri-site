@@ -42,6 +42,7 @@ html {
   background-color: var(--bg-deep);
   scrollbar-width: thin;
   scrollbar-color: rgba(197, 176, 132, 0.38) #121114;
+  touch-action: manipulation;
 }
 
 /* スクロールバー（テーマ色：墨色トラック × 淡金つまみ・ホバー薄桜） */
@@ -93,6 +94,11 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+a,
+button {
+  touch-action: manipulation;
 }
 
 a {
