@@ -87,6 +87,34 @@
       </div>
     </div>
   </div>
+
+  <!-- Picked #VNTsuzuri X Embeds -->
+  {{- with .Site.Data.tweets.items }}
+  <div class="container x-pickup-container">
+    <header class="x-pickup-head">
+      <p class="section-kicker">PICKUP POSTS</p>
+      <h3 class="x-pickup-title">#VNTsuzuri ピックアップ投稿</h3>
+      <p class="x-pickup-desc">X にログインしていなくても、こちらから開発の最新デモや機能紹介をそのままご覧いただけます。</p>
+    </header>
+    <div class="x-embed-grid">
+      {{- range . }}
+      <article class="x-embed-card">
+        <header class="x-embed-card-head">
+          <span class="x-embed-tag">{{ .tag }}</span>
+          <h4 class="x-embed-label">{{ .label }}</h4>
+        </header>
+        <div class="x-embed-body">
+          <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-lang="ja">
+            <p lang="ja" dir="ltr">{{ .fallback }}</p>
+            <a href="{{ .url }}">X でポストを見る ↗</a>
+          </blockquote>
+        </div>
+      </article>
+      {{- end }}
+    </div>
+    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  </div>
+  {{- end }}
 </section>
 
 <!-- Features -->

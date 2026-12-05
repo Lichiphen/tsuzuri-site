@@ -1545,6 +1545,126 @@ a {
   }
 }
 
+/* ==========================================================================
+   #VNTsuzuri Pickup X Embeds
+   ========================================================================== */
+.x-pickup-container {
+  margin-top: 56px;
+}
+
+.x-pickup-head {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.x-pickup-title {
+  margin: 0 0 8px;
+  font-size: 1.28rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--ink-primary);
+}
+
+.x-pickup-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.x-embed-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.x-embed-card {
+  background: var(--bg-tinted);
+  border: 1px solid rgba(197, 176, 132, 0.22);
+  border-radius: 4px;
+  padding: 20px 20px 18px;
+  transition: border-color 0.35s var(--ease-calm), box-shadow 0.35s var(--ease-calm);
+}
+
+.x-embed-card:hover {
+  border-color: rgba(232, 197, 206, 0.42);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+.x-embed-card-head {
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.x-embed-tag {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 0.66rem;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+}
+
+.x-embed-label {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--ink-primary);
+}
+
+.x-embed-body {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.x-embed-body .twitter-tweet,
+.x-embed-body .twitter-tweet-rendered {
+  margin: 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* widgets.js 読み込み前やブロッカー環境での上品なフォールバック表示 */
+.x-embed-body blockquote.twitter-tweet {
+  padding: 16px 18px;
+  background: rgba(18, 17, 20, 0.72);
+  border: 1px solid var(--line-subtle);
+  border-left: 2px solid var(--gold);
+  border-radius: 3px;
+  font-size: 0.88rem;
+  line-height: 1.8;
+  color: var(--ink-secondary);
+}
+
+.x-embed-body blockquote.twitter-tweet p {
+  margin: 0 0 10px;
+}
+
+.x-embed-body blockquote.twitter-tweet a {
+  display: inline-block;
+  font-size: 0.82rem;
+  color: var(--gold);
+  border-bottom: 1px dotted var(--line-gold);
+}
+
+.x-embed-body blockquote.twitter-tweet a:hover {
+  color: var(--sakura);
+  border-color: var(--sakura);
+}
+
+@media (max-width: 860px) {
+  .x-embed-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .x-embed-card {
+    padding: 16px 14px 14px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
