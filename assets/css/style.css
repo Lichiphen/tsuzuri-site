@@ -603,6 +603,10 @@ a {
   gap: 16px;
 }
 
+.inline-card-wide {
+  grid-column: 1 / -1;
+}
+
 .inline-card {
   display: flex;
   flex-direction: column;

@@ -17,6 +17,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
   blogURL = "https://ronron.cloudfree.jp/tsuzuri"
   tweet1URL = "https://twitter.com/RonronAmethyst/status/2125275475899806198"
   tweet2URL = "https://twitter.com/RonronAmethyst/status/2126342763289682051"
+  hashtagURL = "https://x.com/hashtag/VNTsuzuri?src=hashtag_click"
 
 [markup]
   [markup.goldmark]
