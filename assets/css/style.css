@@ -1420,6 +1420,122 @@ a {
   }
 }
 
+/* ==========================================================================
+   Creator Works OGP Showcase
+   ========================================================================== */
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.showcase-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid rgba(197, 176, 132, 0.22);
+  border-radius: 4px;
+  overflow: hidden;
+  transition: border-color 0.35s var(--ease-calm), transform 0.35s var(--ease-calm), box-shadow 0.35s var(--ease-calm);
+}
+
+.showcase-card:hover {
+  border-color: var(--sakura);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.36);
+}
+
+.showcase-thumb {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  background: #0d0c10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.showcase-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-calm);
+}
+
+.showcase-card:hover .showcase-thumb img {
+  transform: scale(1.04);
+}
+
+.showcase-thumb-veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 58%, rgba(18, 17, 20, 0.52) 100%);
+  pointer-events: none;
+}
+
+.showcase-body {
+  padding: 20px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.showcase-genre {
+  align-self: flex-start;
+  margin-bottom: 8px;
+  padding: 2px 9px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  border: 1px solid var(--line-gold);
+  border-radius: 2px;
+  background: rgba(197, 176, 132, 0.08);
+}
+
+.showcase-title {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+  color: var(--ink-primary);
+}
+
+.showcase-card:hover .showcase-title {
+  color: var(--sakura);
+}
+
+.showcase-desc {
+  margin: 0 0 16px;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+}
+
+.showcase-link-label {
+  margin-top: auto;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  transition: color 0.3s var(--ease-calm), transform 0.3s var(--ease-calm);
+}
+
+.showcase-card:hover .showcase-link-label {
+  color: var(--sakura);
+  transform: translateX(3px);
+}
+
+.showcase-footer {
+  margin-top: 32px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

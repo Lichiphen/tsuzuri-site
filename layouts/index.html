@@ -139,8 +139,45 @@
   </div>
 </section>
 
+<!-- Creator Works (OGP Cards) -->
+<section class="section reveal" id="works">
+  <div class="container">
+    <header class="section-head">
+      <p class="section-kicker">CREATOR WORKS</p>
+      <h2 class="section-title">綴で作られた作者の作品</h2>
+      <div class="hairline hairline-sakura" aria-hidden="true"></div>
+      <p class="section-desc">
+        綴の作者自身が手がけた作品の一部です。ノベルADVからカジュアルアクションまで、実際に遊べる作例としてご覧いただけます。
+      </p>
+    </header>
+
+    <div class="showcase-grid">
+      {{- range .Site.Data.works.items }}
+      <a class="showcase-card" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+        <figure class="showcase-thumb">
+          <img src="{{ .image | relURL }}" alt="『{{ .title }}』OGP画像" loading="lazy" decoding="async">
+          <span class="showcase-thumb-veil" aria-hidden="true"></span>
+        </figure>
+        <div class="showcase-body">
+          <span class="showcase-genre">{{ .genre }}</span>
+          <h3 class="showcase-title">{{ .title }}</h3>
+          <p class="showcase-desc">{{ .desc }}</p>
+          <span class="showcase-link-label" aria-hidden="true">作品ページを見る ↗</span>
+        </div>
+      </a>
+      {{- end }}
+    </div>
+
+    <div class="showcase-footer">
+      <a class="btn btn-rond" href="{{ .Site.Params.rondURL }}" target="_blank" rel="noopener noreferrer">
+        ほかの綴作品も見る（Tsuzuri Rond ↗）
+      </a>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ Accordion -->
-<section class="section reveal" id="faq">
+<section class="section section-tinted reveal" id="faq">
   <div class="container container-narrow">
     <header class="section-head">
       <p class="section-kicker">QUESTIONS &amp; ANSWERS</p>
