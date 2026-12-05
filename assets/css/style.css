@@ -43,6 +43,7 @@ html {
   scrollbar-width: thin;
   scrollbar-color: rgba(197, 176, 132, 0.38) #121114;
   touch-action: manipulation;
+  overflow-x: clip;
 }
 
 /* スクロールバー（テーマ色：墨色トラック × 淡金つまみ・ホバー薄桜） */
@@ -1579,6 +1580,9 @@ a {
 }
 
 .x-embed-card {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
   background: var(--bg-tinted);
   border: 1px solid rgba(197, 176, 132, 0.22);
   border-radius: 4px;
@@ -1614,15 +1618,19 @@ a {
 }
 
 .x-embed-body {
-  display: flex;
-  justify-content: center;
+  display: block;
+  width: 100%;
   min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .x-embed-body .twitter-tweet,
-.x-embed-body .twitter-tweet-rendered {
+.x-embed-body .twitter-tweet-rendered,
+.x-embed-body iframe {
   margin: 0 auto !important;
   width: 100% !important;
+  min-width: 0 !important;
   max-width: 100% !important;
 }
 
@@ -1655,13 +1663,17 @@ a {
 }
 
 @media (max-width: 860px) {
+  .x-pickup-container {
+    margin-top: 40px;
+  }
+
   .x-embed-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
   }
 
   .x-embed-card {
-    padding: 16px 14px 14px;
+    padding: 14px 10px 12px;
   }
 }
 
